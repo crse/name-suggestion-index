@@ -82,6 +82,30 @@
       }
     },
     {
+      "displayName": "ATM Bersama",
+      "locationSet": {
+        "include": ["id"]
+      },
+      "tags": {
+        "amenity": "atm",
+        "brand": "ATM Bersama",
+        "brand:wikidata": "Q4654742",
+        "currency:ID": "yes"
+      }
+    },
+    {
+      "displayName": "ATM Link",
+      "locationSet": {
+        "include": ["id"]
+      },
+      "tags": {
+        "amenity": "atm",
+        "brand": "ATM Link",
+        "brand:wikidata": "Q6554231",
+        "currency:ID": "yes"
+      }
+    },
+    {
       "displayName": "atmx by Armaguard",
       "id": "atmx-8509c1",
       "locationSet": {"include": ["au"]},

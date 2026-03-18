@@ -2536,6 +2536,28 @@
       }
     },
     {
+      "displayName": "Bank Banten",
+      "locationSet": {"include": ["id"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank Banten",
+        "brand:wikidata": "Q12474516",
+        "name": "Bank Banten"
+      }
+    },
+    {
+      "displayName": "Bank BCA",
+      "id": "bankcentralasia-aa7852",
+      "locationSet": {"include": ["id"]},
+      "matchNames": ["bank bca", "bca"],
+      "tags": {
+        "amenity": "bank",
+        "brand": "BCA",
+        "brand:wikidata": "Q806626",
+        "official_name": "Bank Central Asia"
+      }
+    },
+    {
       "displayName": "Bank BJB",
       "id": "bankbjb-aa7852",
       "locationSet": {"include": ["id"]},
@@ -2571,18 +2593,6 @@
       }
     },
     {
-      "displayName": "Bank Central Asia",
-      "id": "bankcentralasia-aa7852",
-      "locationSet": {"include": ["id"]},
-      "matchNames": ["bank bca", "bca"],
-      "tags": {
-        "amenity": "bank",
-        "brand": "Bank Central Asia",
-        "brand:wikidata": "Q806626",
-        "name": "Bank Central Asia"
-      }
-    },
-    {
       "displayName": "Bank Danamon",
       "id": "bankdanamon-aa7852",
       "locationSet": {"include": ["id"]},
@@ -2591,6 +2601,16 @@
         "brand": "Bank Danamon",
         "brand:wikidata": "Q4855913",
         "name": "Bank Danamon"
+      }
+    },
+    {
+      "displayName": "Bank INA",
+      "locationSet": {"include": ["id"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank INA",
+        "brand:wikidata": "Q12474493",
+        "name": "Bank INA"
       }
     },
     {
@@ -2614,6 +2634,17 @@
         "brand": "Bank Jago",
         "brand:wikidata": "Q12474471",
         "name": "Bank Jago"
+      }
+    },
+    {
+      "displayName": "Bank Jatim",
+      "locationSet": {"include": ["id"]},
+      "matchNames": ["bank jawa timur"],
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank Jatim",
+        "brand:wikidata": "Q12474496",
+        "name": "Bank Jatim"
       }
     },
     {
@@ -2648,6 +2679,16 @@
         "brand": "Bank Muamalat",
         "brand:wikidata": "Q4855949",
         "name": "Bank Muamalat"
+      }
+    },
+    {
+      "displayName": "Bank NTT",
+      "locationSet": {"include": ["id"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank NTT",
+        "brand:wikidata": "Q19724212",
+        "name": "Bank NTT"
       }
     },
     {
@@ -3056,6 +3097,16 @@
       }
     },
     {
+      "displayName": "Bank Sinarmas",
+      "locationSet": {"include": ["id"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank Sinarmas",
+        "brand:wikidata": "Q61852434",
+        "name": "Bank Sinarmas"
+      }
+    },
+    {
       "displayName": "Bank Syariah Indonesia",
       "id": "banksyariahindonesia-aa7852",
       "locationSet": {"include": ["id"]},
@@ -3071,6 +3122,16 @@
         "brand:wikidata": "Q105574200",
         "name": "Bank Syariah Indonesia",
         "short_name": "BSI"
+      }
+    },
+    {
+      "displayName": "Bank Woori Saudara",
+      "locationSet": {"include": ["id"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank Woori Saudara",
+        "brand:wikidata": "Q4855966",
+        "name": "Bank Woori Saudara"
       }
     },
     {
@@ -4510,20 +4571,6 @@
         "brand:wikidata": "Q12474534",
         "name": "BTN",
         "official_name": "Bank Tabungan Negara"
-      }
-    },
-    {
-      "displayName": "BTPN",
-      "id": "btpn-aa7852",
-      "locationSet": {"include": ["id"]},
-      "tags": {
-        "amenity": "bank",
-        "brand": "BTPN",
-        "brand:en": "BTPN",
-        "brand:id": "BTPN",
-        "brand:wikidata": "Q12474535",
-        "name": "BTPN",
-        "official_name": "Bank BTPN"
       }
     },
     {
@@ -8636,6 +8683,18 @@
       }
     },
     {
+      "displayName": "J Trust Bank",
+      "locationSet": {
+        "include": ["id"]
+      },
+      "tags": {
+        "amenity": "bank",
+        "brand": "J Trust Bank",
+        "brand:wikidata": "Q96100052",
+        "name": "J Trust Bank"
+      }
+    },
+    {
       "displayName": "J&T Banka",
       "id": "jandtbanka-9e9a79",
       "locationSet": {
@@ -12418,6 +12477,20 @@
         "brand": "Slovenská sporiteľňa",
         "brand:wikidata": "Q7541907",
         "name": "Slovenská sporiteľňa"
+      }
+    },
+    {
+      "displayName": "SMBC",
+      "id": "btpn-aa7852",
+      "locationSet": {"include": ["id"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "SMBC",
+        "brand:en": "BTPN",
+        "brand:id": "BTPN",
+        "brand:wikidata": "Q12474535",
+        "name": "SMBC",
+        "official_name": "Bank SMBC Indonesia"
       }
     },
     {
